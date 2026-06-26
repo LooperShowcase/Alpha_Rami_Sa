@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium automotive website with car specs, galleries, search, filters, comparisons, and detailed car pages.">
+    <meta name="theme-color" content="#d71920">
+    <title>Rami Auto Gallery | Modern Car Reviews</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body data-page="home">
+    <div class="loader" id="pageLoader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <span>Loading</span>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="nav" aria-label="Primary navigation">
+            <a class="brand" href="index.html" aria-label="Rami Auto Gallery home">
+                <span class="brand-mark">RS</span>
+                <span class="brand-text">Rami Auto Gallery</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="sr-only">Menu</span>
+            </button>
+            <div class="nav-links" id="primaryNav">
+                <a href="index.html" class="active">Home</a>
+                <a href="AMG.html" class="">AMG ONE</a>
+                <a href="Maybach.html" class="">Maybach</a>
+                <a href="Brabus.html" class="">BRABUS</a>
+                <a href="about.html" class="">About</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                <span class="theme-toggle-icon" aria-hidden="true"></span>
+                <span class="theme-toggle-text">Dark</span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="page-transition">
+        <main id="main">
+            <section class="hero home-hero" style="--hero-image: url('https://cimg2.ibsrv.net/ibimg/hgm/1920x1080-1/100/843/mercedes-benz-amg-one_100843314.jpg');">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">Premium automotive guide</p>
+                    <h1>Rami Auto Gallery</h1>
+                    <p class="hero-copy">Discover luxury cars, tuned performance machines, and engineering icons from around the world with clean specs, galleries, comparisons, and easy search.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#car-knowledge">Learn More</a>
+                        <a class="btn btn-light" href="#featured-cars">Browse Cars</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats-strip" aria-label="Website statistics">
+                <article class="stat-card reveal">
+                    <strong data-counter data-target="18">0</strong>
+                    <span>Cars covered</span>
+                </article>
+                <article class="stat-card reveal">
+                    <strong data-counter data-target="1049">0</strong>
+                    <span>Peak horsepower</span>
+                </article>
+                <article class="stat-card reveal">
+                    <strong data-counter data-target="9">0</strong>
+                    <span>Manufacturers</span>
+                </article>
+                <article class="stat-card reveal">
+                    <strong data-counter data-target="7">0</strong>
+                    <span>Countries</span>
+                </article>
+            </section>
+
+            <section class="section" id="featured-cars">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Browse cars</p>
+                    <h2>Featured Car Cards</h2>
+                    <p>Search by car name, manufacturer, country, horsepower, year, or fuel type. Use filters to narrow the collection.</p>
+                </div>
+
+                <div class="search-panel reveal" role="search">
+                    <label class="sr-only" for="carSearch">Search cars</label>
+                    <input id="carSearch" type="search" placeholder="Search by car, brand, country, horsepower, year, or fuel type" data-car-search>
+                    <div class="filter-grid">
+                        <label>Brand
+                            <select data-filter="manufacturer">
+                                <option value="">All brands</option>
+                                <option value="mercedes-amg">Mercedes-AMG</option>
+                                <option value="mercedes-maybach">Mercedes-Maybach</option>
+                                <option value="brabus">BRABUS</option>
+                            </select>
+                        </label>
+                        <label>Country
+                            <select data-filter="country">
+                                <option value="">All countries</option>
+                                <option value="germany">Germany</option>
+                            </select>
+                        </label>
+                        <label>Min horsepower
+                            <select data-filter="hp">
+                                <option value="0">Any HP</option>
+                                <option value="600">600+ HP</option>
+                                <option value="800">800+ HP</option>
+                                <option value="1000">1000+ HP</option>
+                            </select>
+                        </label>
+                        <label>Max price
+                            <select data-filter="price">
+                                <option value="99999999">Any price</option>
+                                <option value="300000">Under $300k</option>
+                                <option value="750000">Under $750k</option>
+                                <option value="3000000">Under $3M</option>
+                            </select>
+                        </label>
+                        <label>Fuel type
+                            <select data-filter="fuel">
+                                <option value="">All fuel types</option>
+                                <option value="gasoline">Gasoline</option>
+                                <option value="hybrid">Hybrid</option>
+                            </select>
+                        </label>
+                        <label>Transmission
+                            <select data-filter="transmission">
+                                <option value="">All transmissions</option>
+                                <option value="automatic">Automatic</option>
+                                <option value="automated manual">Automated manual</option>
+                            </select>
+                        </label>
+                        <label>Body style
+                            <select data-filter="body">
+                                <option value="">All body styles</option>
+                                <option value="coupe">Coupe</option>
+                                <option value="sedan">Sedan</option>
+                                <option value="four-door">Four-door</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="car-grid" data-car-grid>
+<article class="car-card reveal" data-car-card data-name="mercedes-amg one" data-manufacturer="mercedes-amg" data-country="germany" data-hp="1049" data-year="2022" data-fuel="plug-in hybrid gasoline" data-transmission="7-speed automated manual" data-body="two-seat hypercar coupe" data-price="2700000">
+                    <a class="car-media" href="AMG.html" aria-label="View Mercedes-AMG ONE details">
+                        <img src="https://cimg2.ibsrv.net/ibimg/hgm/1920x1080-1/100/843/mercedes-benz-amg-one_100843314.jpg" alt="Mercedes-AMG ONE" loading="lazy" decoding="async">
+                        <span>Hybrid Hypercar</span>
+                    </a>
+                    <div class="car-card-body">
+                        <h3>Mercedes-AMG ONE</h3>
+                        <p>A Formula 1 inspired road car with hybrid racing technology and extreme aerodynamic performance.</p>
+                        <dl class="mini-specs">
+                            <div><dt>HP</dt><dd>1,049 hp / 1,063 PS</dd></div>
+                            <div><dt>Torque</dt><dd>about 1,280 Nm</dd></div>
+                            <div><dt>Top speed</dt><dd>352 km/h</dd></div>
+                        </dl>
+                        <a class="btn btn-outline" href="AMG.html">View Details</a>
+                    </div>
+                </article>
+<article class="car-card reveal" data-car-card data-name="mercedes-maybach s 680 4matic" data-manufacturer="mercedes-maybach" data-country="germany" data-hp="621" data-year="2021" data-fuel="gasoline" data-transmission="9g-tronic automatic" data-body="full-size luxury sedan" data-price="230000">
+                    <a class="car-media" href="Maybach.html" aria-label="View Mercedes-Maybach S 680 4MATIC details">
+                        <img src="https://images.gateway2lease.com/blog/new-mercedes-s-class-maybach.webp" alt="Mercedes-Maybach S 680 4MATIC" loading="lazy" decoding="async">
+                        <span>Luxury Sedan</span>
+                    </a>
+                    <div class="car-card-body">
+                        <h3>Mercedes-Maybach S 680 4MATIC</h3>
+                        <p>A flagship luxury sedan built for quiet power, rear-seat comfort, and elegant long-distance travel.</p>
+                        <dl class="mini-specs">
+                            <div><dt>HP</dt><dd>621 hp</dd></div>
+                            <div><dt>Torque</dt><dd>900 Nm</dd></div>
+                            <div><dt>Top speed</dt><dd>250 km/h</dd></div>
+                        </dl>
+                        <a class="btn btn-outline" href="Maybach.html">View Details</a>
+                    </div>
+                </article>
+<article class="car-card reveal" data-car-card data-name="brabus rocket 900" data-manufacturer="brabus" data-country="germany" data-hp="888" data-year="2020" data-fuel="gasoline" data-transmission="9-speed automatic" data-body="widebody four-door coupe" data-price="500000">
+                    <a class="car-media" href="Brabus.html" aria-label="View BRABUS Rocket 900 details">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Brabus_900_Cabriolet_back_IMG_0552.jpg/800px-Brabus_900_Cabriolet_back_IMG_0552.jpg" alt="BRABUS Rocket 900" loading="lazy" decoding="async">
+                        <span>Tuned Performance</span>
+                    </a>
+                    <div class="car-card-body">
+                        <h3>BRABUS Rocket 900</h3>
+                        <p>An extreme BRABUS performance build that adds huge power, widebody styling, and a bold luxury cabin.</p>
+                        <dl class="mini-specs">
+                            <div><dt>HP</dt><dd>888 hp / 900 PS</dd></div>
+                            <div><dt>Torque</dt><dd>1,050 Nm limited</dd></div>
+                            <div><dt>Top speed</dt><dd>330 km/h</dd></div>
+                        </dl>
+                        <a class="btn btn-outline" href="Brabus.html">View Details</a>
+                    </div>
+                </article>
+                </div>
+                <p class="no-results" data-no-results hidden>No cars match those filters yet.</p>
+            </section>
+
+            <section class="section" id="car-knowledge">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Explore the market</p>
+                    <h2>Car Guides And Highlights</h2>
+                    <p>Modern car culture blends performance, luxury, efficiency, heritage, and technology. These sections make the site feel like a complete automotive magazine.</p>
+                </div>
+                <div class="topic-grid">
+                    <article class="topic-card reveal"><span>News</span><h3>Latest News</h3><p>Hybrid performance cars, luxury EVs, and limited editions continue to shape the premium market.</p></article>
+                    <article class="topic-card reveal"><span>Brands</span><h3>Popular Brands</h3><p>Mercedes-Benz, AMG, Maybach, BRABUS, Porsche, BMW M, Audi Sport, Ferrari, and Bentley are key names to watch.</p></article>
+                    <article class="topic-card reveal"><span>Speed</span><h3>Best Sports Cars</h3><p>Track-ready engineering, light materials, and active aerodynamics define the most exciting performance cars.</p></article>
+                    <article class="topic-card reveal"><span>Luxury</span><h3>Luxury Cars</h3><p>Quiet cabins, handcrafted trim, advanced suspension, and rear-seat comfort separate true luxury models.</p></article>
+                    <article class="topic-card reveal"><span>Electric</span><h3>Electric Cars</h3><p>Instant torque, silent cruising, and fast charging are changing how premium cars feel on the road.</p></article>
+                    <article class="topic-card reveal"><span>Heritage</span><h3>Classic Cars</h3><p>Classic Mercedes, early AMG models, and rare coachbuilt sedans remain icons for collectors.</p></article>
+                    <article class="topic-card reveal"><span>Future</span><h3>Upcoming Models</h3><p>Expect more software, electrification, lightweight materials, and limited-edition performance projects.</p></article>
+                    <article class="topic-card reveal"><span>Rankings</span><h3>Performance Rankings</h3><p>Compare horsepower, torque, acceleration, top speed, price, and body style at a glance.</p></article>
+                </div>
+            </section>
+
+            <section class="section split-section" id="rankings">
+                <div class="ranking-panel reveal">
+                    <p class="eyebrow">Performance rankings</p>
+                    <h2>Top Performers</h2>
+                    <ol class="ranking-list">
+                        <li><span>01</span><strong>Mercedes-AMG ONE</strong><em>352 km/h</em></li>
+                        <li><span>02</span><strong>BRABUS Rocket 900</strong><em>330 km/h</em></li>
+                        <li><span>03</span><strong>Mercedes-Maybach S 680</strong><em>250 km/h</em></li>
+                    </ol>
+                </div>
+                <div class="ranking-panel red-panel reveal">
+                    <p class="eyebrow">Popular brands</p>
+                    <h2>Brand Focus</h2>
+                    <p>Mercedes-AMG focuses on performance. Mercedes-Maybach focuses on luxury. BRABUS focuses on tuning, exclusivity, and visual impact.</p>
+                    <a class="btn btn-light" href="#comparison">Compare Cars</a>
+                </div>
+            </section>
+
+            <section class="section" id="comparison">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Car comparison</p>
+                    <h2>Specifications At A Glance</h2>
+                    <p>Use this comparison to quickly understand how the featured models differ.</p>
+                </div>
+                <div class="table-card reveal">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Car</th>
+                                <th scope="col">Horsepower</th>
+                                <th scope="col">Torque</th>
+                                <th scope="col">Top Speed</th>
+                                <th scope="col">0-100 km/h</th>
+                                <th scope="col">MSRP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+<tr>
+                            <th scope="row">Mercedes-AMG ONE</th>
+                            <td>1,049 hp / 1,063 PS</td>
+                            <td>about 1,280 Nm</td>
+                            <td>352 km/h</td>
+                            <td>2.9 seconds</td>
+                            <td>about $2.7 million</td>
+                        </tr>
+<tr>
+                            <th scope="row">Mercedes-Maybach S 680 4MATIC</th>
+                            <td>621 hp</td>
+                            <td>900 Nm</td>
+                            <td>250 km/h</td>
+                            <td>4.5 seconds</td>
+                            <td>from about $230,000</td>
+                        </tr>
+<tr>
+                            <th scope="row">BRABUS Rocket 900</th>
+                            <td>888 hp / 900 PS</td>
+                            <td>1,050 Nm limited</td>
+                            <td>330 km/h</td>
+                            <td>2.8 seconds</td>
+                            <td>about $500,000+</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="section" id="faq">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Questions</p>
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-list reveal">
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">Which featured car is the fastest?</button>
+                        <div class="faq-content"><p>The Mercedes-AMG ONE has the highest listed top speed here at 352 km/h.</p></div>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">Which car is best for luxury?</button>
+                        <div class="faq-content"><p>The Mercedes-Maybach S 680 is the luxury-focused choice, especially for rear-seat comfort.</p></div>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">Can I search by horsepower or year?</button>
+                        <div class="faq-content"><p>Yes. The search bar checks horsepower and year, and the filters let you narrow by horsepower, price, fuel type, transmission, and body style.</p></div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand footer-brand" href="index.html" aria-label="Rami Auto Gallery home">
+                        <span class="brand-mark">RS</span>
+                        <span class="brand-text">Rami Auto Gallery</span>
+                    </a>
+                    <p>A modern automotive guide for luxury cars, sports cars, electric vehicles, classic models, and high-performance engineering.</p>
+                </div>
+                <div>
+                    <h2>Quick Links</h2>
+                    <a href="index.html#featured-cars">Featured Cars</a>
+                    <a href="index.html#comparison">Compare Cars</a>
+                    <a href="index.html#faq">FAQ</a>
+                </div>
+                <div>
+                    <h2>Explore</h2>
+                    <a href="AMG.html">AMG ONE</a>
+                    <a href="Maybach.html">Maybach</a>
+                    <a href="Brabus.html">BRABUS</a>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <a href="about.html">About</a>
+                    <a href="mailto:contact@example.com">contact@example.com</a>
+                    <div class="social-links" aria-label="Social media links">
+                        <a href="#" aria-label="GitHub"><span aria-hidden="true">GH</span></a>
+                        <a href="#" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
+                        <a href="#" aria-label="Email"><span aria-hidden="true">@</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rami Sabbagh. All rights reserved.</p>
+                <p>Specifications are approximate and may vary by market, model year, and configuration.</p>
+            </div>
+        </footer>
+    </div>
+
+    <button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll to top">Top</button>
+    <script src="script.js" defer></script>
+</body>
+</html>

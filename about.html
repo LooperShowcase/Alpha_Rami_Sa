@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Rami Auto Gallery, its mission, developer, contact information, and future plans.">
+    <meta name="theme-color" content="#d71920">
+    <title>About | Rami Auto Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body data-page="about">
+    <div class="loader" id="pageLoader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <span>Loading</span>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="nav" aria-label="Primary navigation">
+            <a class="brand" href="index.html" aria-label="Rami Auto Gallery home">
+                <span class="brand-mark">RS</span>
+                <span class="brand-text">Rami Auto Gallery</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="sr-only">Menu</span>
+            </button>
+            <div class="nav-links" id="primaryNav">
+                <a href="index.html" class="">Home</a>
+                <a href="AMG.html" class="">AMG ONE</a>
+                <a href="Maybach.html" class="">Maybach</a>
+                <a href="Brabus.html" class="">BRABUS</a>
+                <a href="about.html" class="active">About</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                <span class="theme-toggle-icon" aria-hidden="true"></span>
+                <span class="theme-toggle-text">Dark</span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="page-transition">
+        <main id="main">
+            <section class="hero about-hero" style="--hero-image: url('https://images.gateway2lease.com/blog/new-mercedes-s-class-maybach.webp');">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">About this website</p>
+                    <h1>Built for people who love cars.</h1>
+                    <p class="hero-copy">This website was created for people who love cars and want to learn about different vehicles around the world through a clean, modern, and enjoyable experience.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#developer">Developer</a>
+                        <a class="btn btn-light" href="#contact">Contact</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section topic-grid about-grid">
+                <article class="topic-card reveal"><span>Mission</span><h2>Our Mission</h2><p>Make car information easy to explore with clear specifications, helpful comparisons, and beautiful visuals.</p></article>
+                <article class="topic-card reveal"><span>Content</span><h2>What You'll Find</h2><p>Detailed car pages, image galleries, performance rankings, search tools, filters, and simple explanations.</p></article>
+                <article class="topic-card reveal"><span>Purpose</span><h2>Why This Website Exists</h2><p>Car research should feel organized and exciting, not confusing. This site brings premium presentation and useful information together.</p></article>
+                <article class="topic-card reveal"><span>Future</span><h2>Future Plans</h2><p>More cars, deeper comparisons, electric vehicle guides, classic car pages, owner notes, and more interactive tools.</p></article>
+            </section>
+
+            <section class="section" id="developer">
+                <div class="developer-card reveal">
+                    <div>
+                        <p class="eyebrow">Developer</p>
+                        <h2>Rami Sabbagh</h2>
+                        <p>This website was designed and developed by Rami Sabbagh. The goal of this project is to provide an informative, modern, and enjoyable experience for car enthusiasts, featuring detailed specifications, beautiful images, and easy navigation.</p>
+                    </div>
+                    <div class="developer-badge" aria-hidden="true">RS</div>
+                </div>
+            </section>
+
+            <section class="section" id="contact">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Get In Touch</h2>
+                </div>
+                <div class="contact-grid">
+                    <a class="contact-card reveal" href="mailto:contact@example.com"><span>Email</span><strong>contact@example.com</strong></a>
+                    <a class="contact-card reveal" href="#"><span>GitHub</span><strong>github.com/placeholder</strong></a>
+                    <a class="contact-card reveal" href="#"><span>LinkedIn</span><strong>linkedin.com/in/placeholder</strong></a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand footer-brand" href="index.html" aria-label="Rami Auto Gallery home">
+                        <span class="brand-mark">RS</span>
+                        <span class="brand-text">Rami Auto Gallery</span>
+                    </a>
+                    <p>A modern automotive guide for luxury cars, sports cars, electric vehicles, classic models, and high-performance engineering.</p>
+                </div>
+                <div>
+                    <h2>Quick Links</h2>
+                    <a href="index.html#featured-cars">Featured Cars</a>
+                    <a href="index.html#comparison">Compare Cars</a>
+                    <a href="index.html#faq">FAQ</a>
+                </div>
+                <div>
+                    <h2>Explore</h2>
+                    <a href="AMG.html">AMG ONE</a>
+                    <a href="Maybach.html">Maybach</a>
+                    <a href="Brabus.html">BRABUS</a>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <a href="about.html">About</a>
+                    <a href="mailto:contact@example.com">contact@example.com</a>
+                    <div class="social-links" aria-label="Social media links">
+                        <a href="#" aria-label="GitHub"><span aria-hidden="true">GH</span></a>
+                        <a href="#" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
+                        <a href="#" aria-label="Email"><span aria-hidden="true">@</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rami Sabbagh. All rights reserved.</p>
+                <p>Specifications are approximate and may vary by market, model year, and configuration.</p>
+            </div>
+        </footer>
+    </div>
+
+    <button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll to top">Top</button>
+    <script src="script.js" defer></script>
+</body>
+</html>
